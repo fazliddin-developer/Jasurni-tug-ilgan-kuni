@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="uz">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jasurni tug'ilgan kuni</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --accent: #0f62fe;
+            --text: #0b1220;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            height: 100%;
+            margin: 0;
+            font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            background: var(--bg);
+            color: var(--text);
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 16px;
+            border-bottom: 1px solid rgba(11, 18, 32, 0.06);
+            position: sticky;
+            top: 0;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.7));
+            backdrop-filter: blur(4px);
+        }
+
+        .brand {
+            font-weight: 700;
+            font-size: 18px
+        }
+
+        .nav-text {
+            flex: 1;
+            margin-left: 12px;
+            padding: 10px;
+            border-radius: 10px;
+            background: #f6f8ff;
+            font-size: 14px
+        }
+
+        .nav-text[contenteditable] {
+            outline: none
+        }
+
+        .image-wrap {
+            padding: 16px
+        }
+
+        .image-wrap img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            display: block
+        }
+
+        .hero {
+            padding: 18px 16px
+        }
+
+        .hero .title {
+            font-size: 28px;
+            line-height: 1.08;
+            margin: 0 0 10px;
+            font-weight: 800
+        }
+
+        .hero .subtitle {
+            font-size: 16px;
+            color: rgba(11, 18, 32, 0.7);
+            margin: 0
+        }
+
+        @media(min-width:480px) {
+            .hero .title {
+                font-size: 34px
+            }
+
+            .nav-text {
+                font-size: 15px
+            }
+        }
+
+        @media(min-width:900px) {
+            body {
+                max-width: 900px;
+                margin: 0 auto
+            }
+
+            .navbar {
+                padding: 18px 20px
+            }
+
+            .image-wrap {
+                padding: 20px
+            }
+
+            .hero {
+                padding: 24px
+            }
+        }
+
+        .edit-hint {
+            position: fixed;
+            right: 12px;
+            bottom: 12px;
+            background: var(--accent);
+            color: white;
+            padding: 8px 12px;
+            border-radius: 999px;
+            font-size: 13px;
+            box-shadow: 0 6px 18px rgba(15, 98, 254, 0.18)
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-text" contenteditable="true" aria-label="Navbar matni">tug'ilgan kuning bn</div>
+    </nav>
+
+    <section class="image-wrap">
+        <img src="photo_2025-12-07_08-42-56.jpg" alt="Namuna rasm">
+    </section>
+
+    <section class="hero">
+        <h1 class="title">tabrik</h1>
+        <p class="subtitle">Jasur do'stim, seni chin qalbimdan tabriklayman! <br> Ota-onangning
+            boshiga doimo sog‘-salomat bo‘l. <br> Xudo bergan umrni baxtli, toleli, farovon qilib o‘tkaz. <br> Umring uzoq,
+            yo‘ling yorug‘ bo‘lsin!</p>
+    </section>
+
+    <div class="edit-hint">Etirozin bo'lsa</div>
+</body>
+
+</html>
